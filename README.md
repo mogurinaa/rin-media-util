@@ -11,6 +11,7 @@ A small Windows app for downloading YouTube and TikTok videos or sound, checking
   - **SDR → HDR10** — convert SDR footage to HDR10 with built-in looks (Natural, Vivid, Boost, HLG), Strength and Fine-tune controls, saved looks, and an optional NVIDIA GPU (NVENC) path for faster encoding.
   - **Real-time preview** of the HDR result while you tune, including side-by-side comparison with the original.
 - **Languages** — English and Bahasa Indonesia (chosen in Settings).
+- **Themes** — Petals and Silk (new installs start in Silk; saved settings keep their theme).
 - **Platform** — Windows 10 and Windows 11.
 
 ## Download
@@ -23,7 +24,7 @@ Get the latest installer, `rin_<version>_x64-setup.exe`, from the [latest releas
 
 ## Automatic updates
 
-When rin opens it checks this repository's Releases for a newer version. If one is available it asks before downloading and installing, and only restarts the app after you agree. Update packages come from this repository's Releases.
+When rin opens it checks this repository's Releases for a newer version. A newer version downloads, installs and reopens rin silently, without asking; if the update fails, rin opens the current version. Update packages come from this repository's Releases.
 
 ## Requirements
 
