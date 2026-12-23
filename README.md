@@ -1,4 +1,4 @@
-# rin
+# rin-media-util
 
 A small Windows app for downloading YouTube and TikTok videos or sound, checking TikTok video stats, and preparing TikTok uploads.
 
@@ -35,4 +35,4 @@ When rin opens it checks this repository's Releases for a newer version. If one 
 
 ## Disclaimer
 
-rin is an independent tool. It is not made by, affiliated with, or endorsed by TikTok.
+rin-media-util is an independent tool. It is not made by, affiliated with, or endorsed by TikTok.
